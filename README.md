@@ -87,6 +87,7 @@ The list covers hosted clipping tools, the open-source building blocks behind th
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Whisper reimplementation on CTranslate2 for faster transcription.
 - [NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) - NVIDIA toolkit for speech recognition and speech models, including Parakeet and Canary.
 - [pyannote.audio](https://github.com/pyannote/pyannote-audio) - Speaker diarization toolkit that tells who spoke when.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; stored on your computer by default.
 - [whisper-timestamped](https://github.com/linto-ai/whisper-timestamped) - Whisper with word-level timestamps and confidence scores.
 - [Whisper](https://github.com/openai/whisper) - OpenAI speech recognition model and code (MIT).
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) - Port of OpenAI Whisper to C/C++.
