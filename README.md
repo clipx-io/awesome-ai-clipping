@@ -42,6 +42,7 @@ The list covers hosted clipping tools, the open-source building blocks behind th
 - [ClipX Stream Highlights Generator](https://clipx.io/tools/stream-highlights-generator) - Turns YouTube Live replays, Twitch VODs and Kick VODs into ranked highlight clips with captions.
 - [Eklipse](https://eklipse.gg/) - Finds highlights in Twitch, Kick and YouTube streams and turns them into vertical clips.
 - [Powder](https://www.powder.gg/) - Windows app that finds highlights in gameplay recordings and finished streams and turns them into clips and vertical edits.
+- [SnipMoments](https://snipmoments.de) - Browser tool from Germany that turns Twitch and Kick VODs, podcasts and uploaded videos into short clips with subtitles.
 - [StreamLadder](https://www.streamladder.com/) - Turns Twitch, YouTube and Kick streams into vertical clips, with an AI clip finder and post scheduling.
 
 ## Podcast Clippers
