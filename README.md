@@ -61,6 +61,7 @@ The list covers hosted clipping tools, the open-source building blocks behind th
 
 - [Submagic](https://www.submagic.co/) - Caption editor with styled captions in many languages and a feature that cuts long videos into shorts.
 - [Zubtitle](https://zubtitle.com/) - Online editor that adds captions, headlines and branding to talking videos and resizes them for each platform.
+- [TranscriptWorks](https://transcriptworks.com/auto-subtitle-generator) - Free automatic subtitle generator with no sign-up. Drop a video or paste a link and download SRT or VTT.
 
 ## Auto-Posting and Scheduling
 
